@@ -27,13 +27,13 @@
 claude mcp add --transport http aidrivelab https://ainews.pcfox.cn/api/mcp
 ```
 
-## Today's Top AI Highlights (2026/12/10)
+## Today's Top AI Highlights (2026/12/11)
 
-- [OpenAI 报告 ChatGPT 与 Codex 单次查询电力及水资源消耗](https://ainews.pcfox.cn/items/i1ec0wl8wyw0l2ikjn2o095c7)
-- [用 AgentCore payments 为 AI 购物智能体实现安全结账](https://ainews.pcfox.cn/items/q6dbjyd7a9ypxg6losx5vopnp)
-- [CUGA 如何让智能体在无人提示时主动监听、执行并向团队聊天频道汇报](https://ainews.pcfox.cn/items/pdzdrhctw7kliafiynl4lqi3x)
-- [Hugging Face 发布 recall-eval 编码智能体记忆评测基准](https://ainews.pcfox.cn/items/mmribbfrzgwu6hbe9yv5o6vnu)
-- [Google DeepMind 发布 Nano Banana 3，支持精确图像编辑与图层拆分](https://ainews.pcfox.cn/items/w56ay4pgzk0w5ivz8jq3x1tu1)
+- [GitHub 发布 2026 年 5 月安全事件调查报告](https://ainews.pcfox.cn/items/k8v99ps0e1pycxpckvqwieaq0)
+- [Nemotron 3 与 3.5 开放训练数据及合成数据构建方法](https://ainews.pcfox.cn/items/du8ssfr8jizr0jf34zkcinmvg)
+- [开源模型的价值与定制时机：从 Prompt 到强化学习的技术选择指南](https://ainews.pcfox.cn/items/xgw5vxhoekce1vr3dli1heeyb)
+- [Phonon TTS 支持语言扩展至 15 种](https://ainews.pcfox.cn/items/y4eyfsmjycpfb50jg9o9t99n6)
+- [欧盟 AI 办公室危害操纵评测结果以标准化开放格式公开](https://ainews.pcfox.cn/items/ork3c5tddm11b8ff3vb6lkvj1)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

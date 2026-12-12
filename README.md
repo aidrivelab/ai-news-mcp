@@ -27,13 +27,13 @@
 claude mcp add --transport http aidrivelab https://ainews.pcfox.cn/api/mcp
 ```
 
-## Today's Top AI Highlights (2026/12/11)
+## Today's Top AI Highlights (2026/12/12)
 
-- [Hugging Face 开源 hf-s3ream：PB 级 S3 数据流式复制到 Buckets](https://ainews.pcfox.cn/items/ox5zxuzgc0xofro03rxnnwrdj)
-- [Databricks 发布 Unity Gateway Smart Router，生产编码 Agent 成本降 50%](https://ainews.pcfox.cn/items/wrrzcflxx65881mtmbw801s3i)
-- [Google Cloud 为 Gemini agent 推出 20+ 合作伙伴插件和 300+ MCP 连接器](https://ainews.pcfox.cn/items/ftvq4dynhk3jw9u1xyijovssn)
-- [Google Cloud 发布 Gemini 平台治理、成本效率与沙箱执行新功能](https://ainews.pcfox.cn/items/cw56tkh8yz8l06p7f6dcgu4o8)
-- [Google Cloud 全球开放 Gemini agent，新增 minis 分层代理与多模型编排](https://ainews.pcfox.cn/items/zid2rd4i4j069lyxert0q8or7)
+- [如何为多智能体编码构建可靠护栏](https://ainews.pcfox.cn/items/cny12qlxuhcr3iurq9z61k6ho)
+- [OpenAI 发布 GPT-6.3 Astra](https://ainews.pcfox.cn/items/tnk3me9crpil9pda6e6il6n93)
+- [Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞](https://ainews.pcfox.cn/items/vayzbkkroblzgt89m1akdxtbo)
+- [用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 搭配生成产品落地页](https://ainews.pcfox.cn/items/bxuzrjgf5flwy9wcmosc6jjzs)
+- [AWS 详解 Claude Managed Agents for Amazon Bedrock 预览版的托管架构与配置流程](https://ainews.pcfox.cn/items/ds41v9jlhnd4uz04n09p6gt1w)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

@@ -27,13 +27,9 @@
 claude mcp add --transport http aidrivelab https://ainews.pcfox.cn/api/mcp
 ```
 
-## Today's Top AI Highlights (2026/12/12)
+## Today's Top AI Highlights (2026/12/14)
 
-- [如何为多智能体编码构建可靠护栏](https://ainews.pcfox.cn/items/cny12qlxuhcr3iurq9z61k6ho)
-- [OpenAI 发布 GPT-6.3 Astra](https://ainews.pcfox.cn/items/tnk3me9crpil9pda6e6il6n93)
-- [Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞](https://ainews.pcfox.cn/items/vayzbkkroblzgt89m1akdxtbo)
-- [用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 搭配生成产品落地页](https://ainews.pcfox.cn/items/bxuzrjgf5flwy9wcmosc6jjzs)
-- [AWS 详解 Claude Managed Agents for Amazon Bedrock 预览版的托管架构与配置流程](https://ainews.pcfox.cn/items/ds41v9jlhnd4uz04n09p6gt1w)
+
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

@@ -1,0 +1,25 @@
+{
+  "name": "ai-news-mcp",
+  "version": "1.0.0",
+  "description": "Remote, zero-auth MCP server exposing read-only tools for AI-industry news, hot topics, stories, and periodic briefings over Streamable HTTP.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aidrivelab/ai-news-mcp.git"
+  },
+  "homepage": "https://ainews.pcfox.cn/agent",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "remote-mcp",
+    "streamable-http",
+    "ai-news",
+    "news"
+  ],
+  "scripts": {
+    "verify": "node verify.mjs"
+  }
+}

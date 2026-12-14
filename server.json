@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aidrivelab/ai-news-mcp",
+  "description": "Remote, zero-auth MCP server: read-only AI news, hot topics, stories, briefings, gallery.",
+  "title": "AIDriveLab AI News",
+  "version": "1.0.0",
+  "websiteUrl": "https://ainews.pcfox.cn/agent",
+  "repository": {
+    "url": "https://github.com/aidrivelab/ai-news-mcp",
+    "source": "github",
+    "id": "1490753661"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ainews.pcfox.cn/api/mcp"
+    }
+  ]
+}

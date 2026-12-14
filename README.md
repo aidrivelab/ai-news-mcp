@@ -286,6 +286,31 @@ node verify.mjs
 - [Developer deployment guides](https://ainews.pcfox.cn/agent) — how to wire
   this server into Cursor, Claude Code, or other MCP clients.
 
+## Server manifest / Registry metadata
+
+`server.json` is this server's machine-readable description in the
+[MCP official Registry](https://registry.modelcontextprotocol.io) format
+(schema `2025-12-11`). It declares the reverse-DNS name
+`io.github.aidrivelab/ai-news-mcp`, the version, the source repository, and the
+remote transport endpoint, so registries and clients can discover and validate
+the server without parsing this README.
+
+The manifest describes a hosted remote service only: there is no local package,
+so `packages` is omitted and the single entry under `remotes` is the Streamable
+HTTP endpoint. The MCP schema does not define a `license` field; the MIT license
+is recorded in [LICENSE.txt](LICENSE.txt) and in `package.json`.
+
+`package.json` carries the repository's own metadata (name, version, MIT
+license, repository, keywords, `"type": "module"`) and the `verify` script. It
+declares no dependencies, because this repository ships no client library — it
+contains the manifest plus `verify.mjs`, which uses the Node.js built-in `fetch`.
+
+Verify the manifest is published and parses as JSON:
+
+```bash
+curl -s https://raw.githubusercontent.com/aidrivelab/ai-news-mcp/master/server.json | head
+```
+
 ## License
 
 MIT — see [LICENSE.txt](LICENSE.txt).

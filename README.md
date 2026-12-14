@@ -42,7 +42,18 @@ All tools are read-only, require no API key, and return JSON.
 claude mcp add --transport http aidrivelab https://ainews.pcfox.cn/api/mcp
 ```
 
-## Today's Top AI Highlights (2026/12/14)
+## Embed the Hot-Topic Card (1 line, any HTML page)
+
+Drop this into any page you control (blog, docs, project homepage) to render the current Top 5 AI hot topics live. It calls `https://ainews.pcfox.cn/api/v1/hot-topics` (anonymous, `Access-Control-Allow-Origin: *`, 60s cache), falls back to a plain link if the API is unreachable, and keeps every style inline so nothing leaks into the host page. Clicks are tagged `utm_source=widget` so embeds are measurable.
+
+```html
+<div data-aidrivelab-hot data-limit="5"></div>
+<script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer></script>
+```
+
+`data-limit` is optional (default `5`). Script size ~4.7 KB, MIT licensed. (GitHub READMEs cannot execute scripts — paste the snippet into your own page.)
+
+## Today's Top AI Highlights (2026/12/15)
 
 - [OpenAI 证明 π 与 e 代数独立，仅用 21 页](https://ainews.pcfox.cn/items/z41o178bj8sjjymj9ibt459gt)
 - [OpenAI 公开 145 页论文，以自研张量几何理论证明扩展黎曼猜想](https://ainews.pcfox.cn/items/tisebmecvfidlvp6cv3sl38sb)

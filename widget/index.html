@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIDriveLab 热点卡片 · 一行嵌入 demo</title>
+<style>
+  body{margin:0;padding:32px 16px;font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f3f4f6;color:#111827}
+  .wrap{max-width:520px;margin:0 auto}
+  h1{font-size:20px;margin:0 0 4px}
+  p.lead{color:#6b7280;margin:0 0 24px}
+  pre{background:#111827;color:#e5e7eb;padding:12px;border-radius:8px;overflow:auto;font-size:12px;line-height:1.5}
+  .card{margin-top:24px}
+  a{color:#2563eb}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AIDriveLab 热点卡片</h1>
+  <p class="lead">免费、匿名、无需 Key 的 AI 热点聚合。一行 <code>&lt;script&gt;</code> 嵌入任意网页，自动读取公开 API。</p>
+
+  <p><strong>嵌入代码（复制到你的页面）：</strong></p>
+<pre>&lt;div data-aidrivelab-hot data-limit="5"&gt;&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer&gt;&lt;/script&gt;</pre>
+
+  <p>如果页面不能加载外部脚本，也可用 iframe：</p>
+<pre>&lt;iframe src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/index.html"
+        width="420" height="430" style="border:0" loading="lazy"&gt;&lt;/iframe&gt;</pre>
+
+  <div class="card">
+    <div data-aidrivelab-hot data-limit="5"></div>
+  </div>
+
+  <p style="margin-top:24px;color:#6b7280;font-size:12px">
+    数据来源 <a href="https://ainews.pcfox.cn/api/v1/hot-topics">/api/v1/hot-topics</a> ·
+    MCP 与 API 接入见 <a href="https://ainews.pcfox.cn/agent">/agent</a> ·
+    代码 MIT
+  </p>
+</div>
+<script src="./aidrivelab-hot.js" defer></script>
+</body>
+</html>

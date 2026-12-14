@@ -7,6 +7,21 @@
 - **llms.txt**: https://ainews.pcfox.cn/llms.txt
 - **Telegram Live Feed**: https://t.me/AIDriveLabNews
 
+## Tools
+
+All tools are read-only, require no API key, and return JSON.
+
+| Tool | What it does |
+| --- | --- |
+| `myhot_get_latest` | Latest items for a 24h or 7d briefing (selected picks or all public items, optional category) |
+| `myhot_search` | Search the last 7 days by topic, company, model, product or person |
+| `myhot_get_hot_topics` | Current Top 10 with ranks and the public IDs needed by `myhot_get_story` |
+| `myhot_get_story` | Timeline, latest development and related events for one story |
+| `myhot_get_daily` | Edited daily overview: latest issue or a specific YYYY-MM-DD |
+| `myhot_get_weekly` | Edited weekly report: latest or a given ISO week |
+| `myhot_get_monthly` | Edited monthly report: latest or a given month |
+| `myhot_get_pictures` | Latest curated AI visual gallery items (infographics, AI art with prompts, UI shots, memes) |
+
 ## Quick Connect (No API Key, No Local Install)
 
 ### Cursor / Claude Desktop / Trae (`mcp.json`)

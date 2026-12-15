@@ -65,11 +65,11 @@ curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aid
 
 ## Today's Top AI Highlights (2026/12/15)
 
+- [Anthropic 发布智能体团队规模扩展的实证研究报告](https://ainews.pcfox.cn/items/xzyygiphoru73h6ib5p5ilpfb)
 - [LangChain 如何为 Deep Agents 构建 evals](https://ainews.pcfox.cn/items/zd7b1xuwl6vmkhpmv9nzvf0oy)
 - [LangChain 发布 Agent 评测就绪分步清单](https://ainews.pcfox.cn/items/m5otad9p8rhb9g7mdi3m49d1n)
 - [OpenRouter 如何用 Nano Banana 3 和 MCP 构建 AI 2D 游戏生成器](https://ainews.pcfox.cn/items/cwnzcj1llwrqnahhbq1pcapbx)
 - [OpenAI 发布 Skydive 实时电脑操作界面](https://ainews.pcfox.cn/items/lk6vuwj6dqgppi2axfypg37zw)
-- [re:Invent 2026 回顾：Amazon Bedrock、AgentCore 与 Strands 控制 AI 成本并治理 Agent 集群](https://ainews.pcfox.cn/items/dje4jsrkwi6wom1b5r5nznl5w)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

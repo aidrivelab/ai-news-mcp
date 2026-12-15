@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI hot-topics widget — live embeddable demo (one script tag)</title>
+<meta name="description" content="A working demo of the AIDriveLab AI hot-topics widget: one div plus one script tag renders a live, self-contained card. Copy the embed code and see every option.">
+<link rel="canonical" href="https://aidrivelab.github.io/ai-news-mcp/widget.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIDriveLab AI News MCP">
+<meta property="og:title" content="AI hot-topics widget — live embeddable demo (one script tag)">
+<meta property="og:description" content="One div plus one script tag renders a live AI hot-topics card. Self-contained, no framework, MIT.">
+<meta property="og:url" content="https://aidrivelab.github.io/ai-news-mcp/widget.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI hot-topics widget — live embeddable demo (one script tag)">
+<meta name="twitter:description" content="One div plus one script tag renders a live AI hot-topics card. Self-contained, no framework, MIT.">
+<style>
+  :root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--accent:#2563eb;--soft:#f9fafb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:44px 0 10px}
+  p.lead{color:var(--muted);font-size:17px;margin:0 0 28px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+  .badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:var(--soft)}
+  pre{background:#111827;color:#e5e7eb;padding:14px 16px;border-radius:10px;overflow:auto;font-size:13px;line-height:1.6}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  p code,li code,td code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:13px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:13px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;font-weight:600;margin:6px 8px 6px 0}
+  .cta.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+  .nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 30px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .nav a{color:var(--muted)}
+  .nav a.here{color:var(--fg);font-weight:600}
+  .note{border-left:3px solid var(--accent);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#374151;margin:14px 0}
+  .note strong{color:var(--fg)}
+  .stage{border:1px dashed #cbd5e1;border-radius:12px;padding:20px;background:#fcfcfd;margin:16px 0 0}
+  .stage-label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 14px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:600px){.two{grid-template-columns:1fr}}
+  .status{font-size:13px;color:var(--muted);margin:10px 0 0}
+  .status b{color:#059669}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="./">Home</a>
+    <a class="here" href="widget.html">Widget demo</a>
+    <a href="claude-desktop.html">Claude Desktop</a>
+    <a href="cursor.html">Cursor</a>
+    <a href="cline.html">Cline</a>
+    <a href="windsurf.html">Windsurf</a>
+    <a href="zh/">中文</a>
+  </nav>
+
+  <h1>AI hot-topics widget</h1>
+  <p class="lead">One <code>&lt;div&gt;</code> and one <code>&lt;script&gt;</code> tag render a live AI hot-topics card. No framework, no build step, no API key. The cards below are rendered by the real script against the live API.</p>
+
+  <div class="badges">
+    <span class="badge">1 div + 1 script</span>
+    <span class="badge">~4.7 KB</span>
+    <span class="badge">MIT</span>
+    <span class="badge">CORS open</span>
+    <span class="badge">Live data</span>
+  </div>
+
+  <a class="cta" href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Get the API / MCP server</a>
+  <a class="cta alt" href="https://github.com/aidrivelab/ai-news-mcp/blob/master/widget/aidrivelab-hot.js">Read the source</a>
+
+  <h2>Live demo</h2>
+  <p>The card below is the actual widget, loading <code>https://ainews.pcfox.cn/api/v1/hot-topics</code> in your browser right now. If the API is unreachable, the script falls back to a single plain link instead of an empty box.</p>
+
+  <div class="stage">
+    <p class="stage-label">Rendered by the real script</p>
+    <div data-aidrivelab-hot data-limit="5"></div>
+    <p class="status" id="adl-status">Waiting for the widget script…</p>
+  </div>
+
+  <h2>Embed it</h2>
+  <p>Paste these two lines where you want the card. That is the entire integration.</p>
+<pre><code>&lt;div data-aidrivelab-hot data-limit="5"&gt;&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer&gt;&lt;/script&gt;</code></pre>
+
+  <h2>Options</h2>
+  <table>
+    <tr><th>Attribute</th><th>Default</th><th>Effect</th></tr>
+    <tr><td><code>data-aidrivelab-hot</code></td><td>—</td><td>Marks the element as a mount point. Required. The script sets it to <code>ready</code> on success or <code>error</code> on failure.</td></tr>
+    <tr><td><code>data-limit</code></td><td><code>5</code></td><td>Number of topics to show. Clamped to 1–10.</td></tr>
+  </table>
+  <p>You can mount several cards on one page; every <code>[data-aidrivelab-hot]</code> element gets filled from a single fetch.</p>
+
+  <h2>Two cards on one page</h2>
+  <div class="stage">
+    <p class="stage-label">data-limit="3" and data-limit="10"</p>
+    <div class="two">
+      <div data-aidrivelab-hot data-limit="3"></div>
+      <div data-aidrivelab-hot data-limit="10"></div>
+    </div>
+  </div>
+
+  <h2>Where to host it</h2>
+  <p>Works on any HTTPS page, including static site generators, GitHub Pages, Notion-style embeds, and plain hand-written HTML. The script sets every style inline, so no external CSS or CDN stylesheet is needed, and it is served by jsDelivr with <code>application/javascript</code>.</p>
+  <div class="note">
+    <strong>Why this page exists on GitHub Pages.</strong> jsDelivr serves <code>.html</code> files as <code>text/plain</code>, so a demo hosted from the jsDelivr mirror of the repo would show source code instead of a rendered card. GitHub Pages is the one place this demo can actually run.
+  </div>
+
+  <h2>Data behind the card</h2>
+  <p>The widget reads a public, anonymous JSON endpoint. You can call it directly if you want the raw data:</p>
+<pre><code>curl -sS https://ainews.pcfox.cn/api/v1/hot-topics</code></pre>
+  <p>It returns <code>schemaVersion</code>, <code>count</code>, and an <code>items</code> array. Each item carries <code>rank</code>, <code>title</code>, <code>source</code>, <code>links</code>, and <code>storyPublicId</code>. The same data is available to AI agents through the <a href="./">MCP server</a>.</p>
+
+  <h2>Troubleshooting</h2>
+  <table>
+    <tr><th>Symptom</th><th>Likely cause</th></tr>
+    <tr><td>Nothing appears</td><td>The script tag is missing, or the div has no <code>data-aidrivelab-hot</code> attribute.</td></tr>
+    <tr><td>A single plain link appears</td><td>The API request failed; the element carries <code>data-aidrivelab-hot="error"</code>.</td></tr>
+    <tr><td>You see raw HTML source</td><td>You are opening the demo through a <code>.html</code> URL served as <code>text/plain</code>. Host it over HTTP(S) instead.</td></tr>
+    <tr><td>Card renders but looks unstyled</td><td>Another stylesheet is overriding element styles. The widget only sets inline styles on its own nodes; scoped <code>!important</code> rules elsewhere can still win.</td></tr>
+  </table>
+
+  <hr>
+  <p><a class="cta" href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Connect the MCP server</a> <a class="cta alt" href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Read the guides</a></p>
+
+  <footer>
+    AIDriveLab AI News MCP · MIT · data from <a href="https://ainews.pcfox.cn?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">ainews.pcfox.cn</a> ·
+    <a href="https://github.com/aidrivelab/ai-news-mcp">github.com/aidrivelab/ai-news-mcp</a>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer></script>
+<script>
+  // Demo-only status line. Reports what the widget script actually did.
+  (function () {
+    function poll() {
+      var el = document.getElementById('adl-status');
+      if (!el) return;
+      var tries = 0;
+      var t = setInterval(function () {
+        var nodes = document.querySelectorAll('[data-aidrivelab-hot]');
+        var ready = 0, err = 0;
+        for (var i = 0; i < nodes.length; i++) {
+          var s = nodes[i].getAttribute('data-aidrivelab-hot');
+          if (s === 'ready') ready++;
+          else if (s === 'error') err++;
+        }
+        if (ready || err || ++tries > 60) {
+          clearInterval(t);
+          var count = document.querySelectorAll('.adl-hot li').length;
+          el.innerHTML = ready
+            ? '<b>Rendered.</b> ' + ready + ' card(s) mounted, ' + count + ' list item(s) from the live API.'
+            : 'Widget did not render (status: ' + (err ? 'error' : 'no script') + ').';
+        }
+      }, 100);
+    }
+    if (document.readyState === 'complete') poll();
+    else window.addEventListener('load', poll);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add the AI news MCP server to Claude Desktop (Custom Connector steps)</title>
+<meta name="description" content="How to connect the AIDriveLab AI news MCP server to Claude Desktop: the documented Custom Connector flow, the config file paths, and the JSON entry with the exact URL.">
+<link rel="canonical" href="https://aidrivelab.github.io/ai-news-mcp/claude-desktop.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AIDriveLab AI News MCP">
+<meta property="og:title" content="Add the AI news MCP server to Claude Desktop">
+<meta property="og:description" content="The documented Custom Connector flow, the config file paths, and the exact JSON for the AIDriveLab AI news MCP server.">
+<meta property="og:url" content="https://aidrivelab.github.io/ai-news-mcp/claude-desktop.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Add the AI news MCP server to Claude Desktop">
+<meta name="twitter:description" content="Custom Connector steps, config file paths, and the exact JSON for the AIDriveLab AI news MCP server.">
+<style>
+  :root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--accent:#2563eb;--soft:#f9fafb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:44px 0 10px}
+  p.lead{color:var(--muted);font-size:17px;margin:0 0 28px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+  .badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:var(--soft)}
+  pre{background:#111827;color:#e5e7eb;padding:14px 16px;border-radius:10px;overflow:auto;font-size:13px;line-height:1.6}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  p code,li code,td code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:13px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:13px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;font-weight:600;margin:6px 8px 6px 0}
+  .cta.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+  .nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 30px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .nav a{color:var(--muted)}
+  .nav a.here{color:var(--fg);font-weight:600}
+  .note{border-left:3px solid var(--accent);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#374151;margin:14px 0}
+  .note strong{color:var(--fg)}
+  .warn{border-left:3px solid #d97706;background:#fffbeb;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#78350f;margin:14px 0}
+  ol.steps{padding-left:22px;margin:10px 0 0}
+  ol.steps li{margin:0 0 10px}
+  .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 5px;background:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="./">Home</a>
+    <a href="widget.html">Widget demo</a>
+    <a class="here" href="claude-desktop.html">Claude Desktop</a>
+    <a href="cursor.html">Cursor</a>
+    <a href="cline.html">Cline</a>
+    <a href="windsurf.html">Windsurf</a>
+    <a href="zh/">中文</a>
+  </nav>
+
+  <h1>Claude Desktop</h1>
+  <p class="lead">Anthropic documents remote MCP servers for Claude Desktop as <strong>Custom Connectors</strong> added in Settings — not as an entry in <code>claude_desktop_config.json</code>. This page covers the documented flow, then the config file paths, because the two are easy to confuse.</p>
+
+  <div class="badges">
+    <span class="badge">Streamable HTTP</span>
+    <span class="badge">No auth</span>
+    <span class="badge">Custom Connector</span>
+    <span class="badge">HTTPS 443</span>
+  </div>
+
+  <div class="note">
+    <strong>Server details.</strong> URL: <code>https://ainews.pcfox.cn/api/mcp</code><br>
+    Transport: Streamable HTTP. Authentication: none. It is served over HTTPS on the standard port 443, which is what Claude's connector requirements call for.
+  </div>
+
+  <h2>Add it as a Custom Connector</h2>
+  <ol class="steps">
+    <li>Open Claude Desktop and go to Settings — either the documented shortcut <span class="kbd">Ctrl</span> + <span class="kbd">,</span> or the top-left menu icon → <em>File</em> → <em>Settings</em>.</li>
+    <li>Click <em>Connectors</em> in the sidebar.</li>
+    <li>Click <em>Add</em> at the top right, then <em>Add custom connector</em>.</li>
+    <li>Enter the server URL exactly: <code>https://ainews.pcfox.cn/api/mcp</code></li>
+    <li>Click <em>Add</em> and complete the connection. No OAuth step is needed for this server, because it requires no authentication.</li>
+    <li>In the connector's settings, enable the tools you want Claude to use. All eight are read-only.</li>
+  </ol>
+
+  <div class="warn">
+    <strong>Network requirement, not a bug.</strong> Claude connects to remote connectors from Anthropic's cloud infrastructure, not from your machine, and it requires the standard HTTPS port (443). A self-hosted or VPN-only server will not connect even if it loads in your browser. <code>ainews.pcfox.cn</code> is public and on 443, so it meets both conditions.
+  </div>
+
+  <h2>The config file, and what it is actually for</h2>
+  <p>Claude Desktop's local config file is documented for <strong>local (stdio) servers</strong> — servers Claude launches as a process on your machine. It is not the documented path for adding a remote HTTP endpoint. The file locations are:</p>
+  <table>
+    <tr><th>Platform</th><th>Path</th></tr>
+    <tr><td>macOS</td><td><code>~/Library/Application Support/Claude/claude_desktop_config.json</code></td></tr>
+    <tr><td>Windows</td><td><code>%APPDATA%\Claude\claude_desktop_config.json</code></td></tr>
+    <tr><td>Linux</td><td><code>~/.config/Claude/claude_desktop_config.json</code></td></tr>
+  </table>
+  <p>You can also open it from the app: <em>Settings → Developer → Edit Config</em>.</p>
+
+  <h2>If you are working from JSON</h2>
+  <p>Some third-party write-ups show a remote entry inside <code>claude_desktop_config.json</code> using <code>url</code>, like this:</p>
+<pre><code>{
+  "mcpServers": {
+    "aidrivelab-ai-news": {
+      "url": "https://ainews.pcfox.cn/api/mcp"
+    }
+  }
+}</code></pre>
+  <p>If your Claude Desktop build accepts it, this is the entry to use — the URL and the key name are correct. But I could not find this shape in Anthropic's current documentation, which documents the file for local stdio servers and remote servers through Custom Connectors. If the entry is ignored, use the Custom Connector flow above instead of debugging the JSON.</p>
+
+  <h2>Verify the endpoint from your machine</h2>
+  <p>Before blaming the client, confirm the server answers. This should print eight tool names:</p>
+<pre><code>curl -sS -X POST https://ainews.pcfox.cn/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</code></pre>
+
+  <h2>The 8 tools</h2>
+  <table>
+    <tr><th>Tool</th><th>What it returns</th></tr>
+    <tr><td><code>myhot_get_latest</code></td><td>Latest items for a 24-hour or 7-day briefing</td></tr>
+    <tr><td><code>myhot_search</code></td><td>Topic, company, model, product, or person search over 7 days</td></tr>
+    <tr><td><code>myhot_get_hot_topics</code></td><td>Current Top 10 events with ranks and story public IDs</td></tr>
+    <tr><td><code>myhot_get_story</code></td><td>One story's timeline and digest, by public ID</td></tr>
+    <tr><td><code>myhot_get_daily</code></td><td>The edited daily overview</td></tr>
+    <tr><td><code>myhot_get_weekly</code></td><td>The edited weekly report</td></tr>
+    <tr><td><code>myhot_get_monthly</code></td><td>The edited monthly report</td></tr>
+    <tr><td><code>myhot_get_pictures</code></td><td>Curated AI visual gallery items</td></tr>
+  </table>
+
+  <h2>Official references</h2>
+  <table>
+    <tr><th>Topic</th><th>Link</th></tr>
+    <tr><td>Custom connectors (remote MCP)</td><td><a href="https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp">support.claude.com · custom connectors</a></td></tr>
+    <tr><td>Remote server walkthrough</td><td><a href="https://modelcontextprotocol.io/docs/develop/connect-remote-servers">modelcontextprotocol.io · connect remote servers</a></td></tr>
+    <tr><td>Local servers and config paths</td><td><a href="https://modelcontextprotocol.io/docs/develop/connect-local-servers">modelcontextprotocol.io · connect local servers</a></td></tr>
+  </table>
+
+  <hr>
+  <p><a class="cta" href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Connect your client</a> <a class="cta alt" href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Main guides</a></p>
+  <p style="font-size:14px;color:#6b7280">Other clients: <a href="cursor.html">Cursor</a> · <a href="cline.html">Cline</a> · <a href="windsurf.html">Windsurf</a></p>
+
+  <footer>
+    AIDriveLab AI News MCP · MIT · data from <a href="https://ainews.pcfox.cn?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">ainews.pcfox.cn</a> ·
+    <a href="https://github.com/aidrivelab/ai-news-mcp">github.com/aidrivelab/ai-news-mcp</a>
+  </footer>
+</div>
+</body>
+</html>

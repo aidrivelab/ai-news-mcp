@@ -6,6 +6,19 @@
 <title>AIDriveLab AI News MCP — hosted, zero-auth MCP server for AI news</title>
 <meta name="description" content="Hosted AI-news MCP server with 8 read-only tools. Streamable HTTP, no API key, no install. One line to embed a live AI hot-topic card in any page.">
 <link rel="canonical" href="https://aidrivelab.github.io/ai-news-mcp/">
+<meta name="robots" content="index,follow">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIDriveLab AI News MCP">
+<meta property="og:title" content="AIDriveLab AI News MCP — hosted, zero-auth MCP server for AI news">
+<meta property="og:description" content="Hosted AI-news MCP server with 8 read-only tools. Streamable HTTP, no API key, no install. One line to embed a live AI hot-topic card in any page.">
+<meta property="og:url" content="https://aidrivelab.github.io/ai-news-mcp/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AIDriveLab AI News MCP — hosted, zero-auth MCP server for AI news">
+<meta name="twitter:description" content="Hosted AI-news MCP server with 8 read-only tools. Streamable HTTP, no API key, no install. One line to embed a live AI hot-topic card in any page.">
+
 <style>
   :root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--accent:#2563eb;--soft:#f9fafb}
   *{box-sizing:border-box}
@@ -30,10 +43,86 @@
   .zh{color:var(--muted);font-size:14px}
   footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
   hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+  .nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 30px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .nav a{color:var(--muted)}
+  .nav a.here{color:var(--fg);font-weight:600}
+  .note{border-left:3px solid var(--accent);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#374151;margin:14px 0}
+  .note strong{color:var(--fg)}
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "AIDriveLab AI News MCP",
+      "description": "Hosted Model Context Protocol server for AI-industry news. Eight read-only tools over Streamable HTTP, with no API key and no local install.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "url": "https://aidrivelab.github.io/ai-news-mcp/",
+      "sameAs": "https://github.com/aidrivelab/ai-news-mcp",
+      "softwareVersion": "4.0.0",
+      "license": "https://github.com/aidrivelab/ai-news-mcp/blob/master/LICENSE.txt",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The hosted endpoint and the widget are free to use, and the server code is MIT licensed. There is no paid tier mentioned in the public documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The endpoint at https://ainews.pcfox.cn/api/mcp accepts anonymous requests. There is no signup, token, or OAuth step. You only need an MCP client that supports Streamable HTTP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which clients work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any client that supports the Streamable HTTP transport. This site has verified setup pages for Claude Desktop (via Custom Connectors), Cursor / Grok Build, Cline, and Windsurf / Devin Local. A bare HTTP POST with curl also works."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it read-only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All eight tools are read-only: they fetch news, search, stories, briefings, and gallery items, and cannot create, modify, or delete anything. Every tool declares readOnlyHint true in its MCP annotations."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="wrap">
+
+  <nav class="nav">
+    <a class="here" href="./">Home</a>
+    <a href="widget.html">Widget demo</a>
+    <a href="claude-desktop.html">Claude Desktop</a>
+    <a href="cursor.html">Cursor</a>
+    <a href="cline.html">Cline</a>
+    <a href="windsurf.html">Windsurf</a>
+    <a href="zh/">中文</a>
+  </nav>
 
   <h1>AIDriveLab AI News MCP</h1>
   <p class="lead">A hosted <strong>Model Context Protocol</strong> server for AI-industry news. Eight read-only tools, Streamable HTTP transport, no API key, no local install, no signup.</p>
@@ -50,29 +139,33 @@
   <a class="cta alt" href="https://github.com/aidrivelab/ai-news-mcp">Source on GitHub</a>
 
   <h2>Add it to your MCP client</h2>
-  <p>Any Streamable-HTTP client — Claude Desktop, Cursor, Cline, Windsurf, or a bare HTTP call. Paste this into your MCP config:</p>
+  <p>The endpoint is <code>https://ainews.pcfox.cn/api/mcp</code> over Streamable HTTP. The entry you add depends on the client — the field names and file paths differ:</p>
 <pre><code>{
   "mcpServers": {
     "aidrivelab-ai-news": {
-      "type": "streamable-http",
       "url": "https://ainews.pcfox.cn/api/mcp"
     }
   }
 }</code></pre>
-  <p class="zh">中文说明与分客户端步骤：<a href="https://ainews.pcfox.cn/guides/claude-mcp-remote-ai-news-source-3-line-setup?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">Claude / Cursor 3 行接入指南</a></p>
+  <p class="zh">Client-specific pages, with the exact file path and the exact JSON for each: <a href="claude-desktop.html">Claude Desktop</a>, <a href="cursor.html">Cursor</a>, <a href="cline.html">Cline</a>, <a href="windsurf.html">Windsurf</a>.</p>
+
+  <div class="note">
+    <strong>Claude Desktop is different.</strong> Anthropic documents remote MCP servers for Claude Desktop as <em>Custom Connectors</em> added in Settings, not as an entry in <code>claude_desktop_config.json</code> (that file is documented for local stdio servers). See the <a href="claude-desktop.html">Claude Desktop page</a> for the exact steps.
+  </div>
 
   <h2>The 8 tools</h2>
   <table>
     <tr><th>Tool</th><th>What it returns</th></tr>
-    <tr><td><code>myhot_get_latest</code></td><td>Newest items across all sources</td></tr>
-    <tr><td><code>myhot_search</code></td><td>Keyword search over stored news</td></tr>
-    <tr><td><code>myhot_get_hot_topics</code></td><td>Currently ranked hot events</td></tr>
-    <tr><td><code>myhot_get_story</code></td><td>One event in depth, by public ID</td></tr>
-    <tr><td><code>myhot_get_daily</code></td><td>Daily briefing</td></tr>
-    <tr><td><code>myhot_get_weekly</code></td><td>Weekly digest</td></tr>
-    <tr><td><code>myhot_get_monthly</code></td><td>Monthly digest</td></tr>
-    <tr><td><code>myhot_get_pictures</code></td><td>Visual gallery items</td></tr>
+    <tr><td><code>myhot_get_latest</code></td><td>Latest items for a 24-hour or 7-day briefing; <code>selected</code> editorial picks or all public items</td></tr>
+    <tr><td><code>myhot_search</code></td><td>Topic, company, model, product, or person search over the last 7 days</td></tr>
+    <tr><td><code>myhot_get_hot_topics</code></td><td>The current Top 10 events with one-based ranks and story public IDs</td></tr>
+    <tr><td><code>myhot_get_story</code></td><td>One story's evolving timeline, latest development, and AI digest, by public ID</td></tr>
+    <tr><td><code>myhot_get_daily</code></td><td>The edited daily overview, latest or a given <code>YYYY-MM-DD</code></td></tr>
+    <tr><td><code>myhot_get_weekly</code></td><td>The edited weekly report for the latest or a given ISO week</td></tr>
+    <tr><td><code>myhot_get_monthly</code></td><td>The edited monthly report for the latest or a given month</td></tr>
+    <tr><td><code>myhot_get_pictures</code></td><td>Curated AI visual gallery items: infographics, AI art, UI screenshots, memes</td></tr>
   </table>
+  <p class="zh">Tool names are taken from the live <code>tools/list</code> response of the hosted server, not from a copy.</p>
 
   <h2>Verify it is live</h2>
 <pre><code>curl -sS -X POST https://ainews.pcfox.cn/api/mcp \
@@ -81,25 +174,44 @@
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</code></pre>
 
   <h2>Embed a live hot-topic card (1 line)</h2>
-  <p>Drop this into any static blog, docs page, or project homepage. It renders the current Top 5 AI hot topics live, keeps every style inline, and falls back to a plain link if the API is unreachable. ~4.7&nbsp;KB, MIT.</p>
+  <p>Drop this into any static blog, docs page, or project homepage. It renders the current AI hot topics live, keeps every style inline, and falls back to a plain link if the API is unreachable. ~4.7&nbsp;KB, MIT.</p>
 <pre><code>&lt;div data-aidrivelab-hot data-limit="5"&gt;&lt;/div&gt;
 &lt;script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer&gt;&lt;/script&gt;</code></pre>
-  <p class="zh"><code>data-limit</code> 可选，默认 5。点击带 <code>utm_source=widget</code>，嵌入效果可归因。</p>
+  <p class="zh"><code>data-limit</code> is optional, default 5. See the <a href="widget.html">working widget demo</a> for a rendered example and options.</p>
 
   <div class="card-demo">
     <div data-aidrivelab-hot data-limit="5"></div>
   </div>
 
   <hr>
+  <h2>Frequently asked</h2>
+  <p><strong>Is it free?</strong><br>Yes. The hosted endpoint and the widget are free, and the server code is MIT licensed. There is no paid tier mentioned in the public documentation.</p>
+  <p><strong>Do I need an API key?</strong><br>No. The endpoint accepts anonymous requests — no signup, token, or OAuth step. You only need a client that supports Streamable HTTP.</p>
+  <p><strong>Which clients work?</strong><br>Any Streamable-HTTP client. This site has verified setup pages for <a href="claude-desktop.html">Claude Desktop</a> (Custom Connectors), <a href="cursor.html">Cursor / Grok Build</a>, <a href="cline.html">Cline</a>, and <a href="windsurf.html">Windsurf / Devin Local</a>. A plain <code>curl</code> POST works too.</p>
+  <p><strong>Is it read-only?</strong><br>Yes. All eight tools are read-only and declare <code>readOnlyHint: true</code>. They cannot create, modify, or delete anything.</p>
+
+  <h2>All pages</h2>
+  <table>
+    <tr><th>Page</th><th>What it is for</th></tr>
+    <tr><td><a href="widget.html">Widget demo</a></td><td>A live, runnable hot-topics card with copy-paste embed code</td></tr>
+    <tr><td><a href="claude-desktop.html">Claude Desktop setup</a></td><td>Custom Connector steps and config paths</td></tr>
+    <tr><td><a href="cursor.html">Cursor setup</a></td><td><code>mcp.json</code> paths for project and global scope</td></tr>
+    <tr><td><a href="cline.html">Cline setup</a></td><td>VS Code extension UI and <code>cline_mcp_settings.json</code></td></tr>
+    <tr><td><a href="windsurf.html">Windsurf setup</a></td><td>Devin Local MCP config and the legacy Windsurf path</td></tr>
+    <tr><td><a href="zh/">中文首页</a></td><td>Chinese-language overview and quick start</td></tr>
+  </table>
+
+  <hr>
   <h2>What else is public</h2>
   <table>
     <tr><th>Surface</th><th>URL</th></tr>
-    <tr><td>MCP endpoint</td><td><a href="https://ainews.pcfox.cn/api/mcp?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">ainews.pcfox.cn/api/mcp</a></td></tr>
+    <tr><td>MCP endpoint</td><td><a href="https://ainews.pcfox.cn/api/mcp">ainews.pcfox.cn/api/mcp</a></td></tr>
     <tr><td>Hot topics JSON</td><td><a href="https://ainews.pcfox.cn/api/v1/hot-topics?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/api/v1/hot-topics</a></td></tr>
     <tr><td>RSS</td><td><a href="https://ainews.pcfox.cn/rss.xml?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/rss.xml</a></td></tr>
     <tr><td>For AI agents</td><td><a href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/agent</a></td></tr>
     <tr><td>LLM index</td><td><a href="https://ainews.pcfox.cn/llms.txt?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/llms.txt</a></td></tr>
     <tr><td>Tutorials</td><td><a href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/guides</a></td></tr>
+    <tr><td>Telegram channel</td><td><a href="https://t.me/AIDriveLabNews">t.me/AIDriveLabNews</a></td></tr>
   </table>
 
   <footer>

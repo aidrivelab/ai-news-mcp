@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIDriveLab AI 新闻 MCP 服务器 — 免 Key、免安装的远程 MCP 服务</title>
+<meta name="description" content="托管式 AI 新闻 MCP 服务器，8 个只读工具，Streamable HTTP 传输，无需 API Key、无需本地安装。提供 Claude、Cursor、Cline、Windsurf 接入配置与中文教程。">
+<link rel="canonical" href="https://aidrivelab.github.io/ai-news-mcp/zh/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIDriveLab AI News MCP">
+<meta property="og:title" content="AIDriveLab AI 新闻 MCP 服务器 — 免 Key、免安装的远程 MCP 服务">
+<meta property="og:description" content="托管式 AI 新闻 MCP 服务器，8 个只读工具，Streamable HTTP 传输，无需 API Key、无需本地安装。">
+<meta property="og:url" content="https://aidrivelab.github.io/ai-news-mcp/zh/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AIDriveLab AI 新闻 MCP 服务器 — 免 Key、免安装的远程 MCP 服务">
+<meta name="twitter:description" content="托管式 AI 新闻 MCP 服务器，8 个只读工具，Streamable HTTP 传输，无需 API Key、无需本地安装。">
+<style>
+  :root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--accent:#2563eb;--soft:#f9fafb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:44px 0 10px}
+  p.lead{color:var(--muted);font-size:17px;margin:0 0 28px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+  .badge{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:var(--soft)}
+  pre{background:#111827;color:#e5e7eb;padding:14px 16px;border-radius:10px;overflow:auto;font-size:13px;line-height:1.6}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  p code,li code,td code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:13px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:13px}
+  .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;font-weight:600;margin:6px 8px 6px 0}
+  .cta.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .card-demo{margin:16px 0 0}
+  .zh{color:var(--muted);font-size:14px}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+  .nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:0 0 30px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .nav a{color:var(--muted)}
+  .nav a.here{color:var(--fg);font-weight:600}
+  .note{border-left:3px solid var(--accent);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#374151;margin:14px 0}
+  .note strong{color:var(--fg)}
+  .wechat{margin:16px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--soft);font-size:14px;color:#374151}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="../">English</a>
+    <a href="../widget.html">组件演示</a>
+    <a href="../claude-desktop.html">Claude Desktop</a>
+    <a href="../cursor.html">Cursor</a>
+    <a href="../cline.html">Cline</a>
+    <a href="../windsurf.html">Windsurf</a>
+    <a class="here" href="./">中文</a>
+  </nav>
+
+  <h1>AIDriveLab AI 新闻 MCP 服务器</h1>
+  <p class="lead">一个托管在云端的 <strong>MCP（Model Context Protocol）</strong>服务器，为 AI 客户端提供 AI 行业新闻、热点事件、日报周报与图库数据。共 8 个只读工具，采用 Streamable HTTP 传输，<strong>不需要 API Key，不需要本地安装，不需要注册</strong>。</p>
+
+  <div class="badges">
+    <span class="badge">Streamable HTTP</span>
+    <span class="badge">零鉴权</span>
+    <span class="badge">8 个只读工具</span>
+    <span class="badge">myhot 4.0.0</span>
+    <span class="badge">MIT 协议</span>
+  </div>
+
+  <a class="cta" href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">立即接入</a>
+  <a class="cta alt" href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">查看教程</a>
+
+  <h2>一行配置接入</h2>
+  <p>服务地址是 <code>https://ainews.pcfox.cn/api/mcp</code>，传输方式为 Streamable HTTP。多数客户端只需在 MCP 配置里加入下面这一段：</p>
+<pre><code>{
+  "mcpServers": {
+    "aidrivelab-ai-news": {
+      "url": "https://ainews.pcfox.cn/api/mcp"
+    }
+  }
+}</code></pre>
+  <div class="note">
+    <strong>注意各客户端写法不同。</strong>Cursor 读取 <code>.cursor/mcp.json</code>；Cline 需要显式写上 <code>"type": "streamableHttp"</code>；Windsurf / Devin 使用 <code>mcp_config.json</code>，字段名可能是 <code>serverUrl</code> 或 <code>url</code>；Claude Desktop 则要通过「自定义连接器」在设置里添加。具体路径与 JSON 请见各客户端页面：
+    <a href="../claude-desktop.html">Claude Desktop</a>、
+    <a href="../cursor.html">Cursor</a>、
+    <a href="../cline.html">Cline</a>、
+    <a href="../windsurf.html">Windsurf</a>。
+  </div>
+
+  <h2>8 个工具（取自线上 tools/list 返回）</h2>
+  <table>
+    <tr><th>工具名</th><th>返回内容</th></tr>
+    <tr><td><code>myhot_get_latest</code></td><td>24 小时或 7 天窗口的最新条目，可选编辑精选或全部公开条目</td></tr>
+    <tr><td><code>myhot_search</code></td><td>按话题、公司、模型、产品或人物检索最近 7 天内容</td></tr>
+    <tr><td><code>myhot_get_hot_topics</code></td><td>当前热点 Top 10，带名次与事件 public ID</td></tr>
+    <tr><td><code>myhot_get_story</code></td><td>按 public ID 读取单个事件的演化时间线与 AI 摘要</td></tr>
+    <tr><td><code>myhot_get_daily</code></td><td>编辑整理的日报，可指定 <code>YYYY-MM-DD</code></td></tr>
+    <tr><td><code>myhot_get_weekly</code></td><td>编辑整理的周报，可指定 ISO 周</td></tr>
+    <tr><td><code>myhot_get_monthly</code></td><td>编辑整理的月报，可指定月份</td></tr>
+    <tr><td><code>myhot_get_pictures</code></td><td>精选 AI 视觉图库：信息图、AI 绘画、产品截图、梗图</td></tr>
+  </table>
+
+  <h2>先确认服务可用</h2>
+  <p>如果客户端里看不到工具，先用命令行确认服务器有响应。正常会返回 8 个工具名：</p>
+<pre><code>curl -sS -X POST https://ainews.pcfox.cn/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</code></pre>
+
+  <h2>常用场景</h2>
+  <table>
+    <tr><th>你想问的</th><th>会被调用的工具</th></tr>
+    <tr><td>「今天 AI 圈有什么新闻？」</td><td><code>myhot_get_latest</code></td></tr>
+    <tr><td>「现在最热的 AI 事件是什么？」</td><td><code>myhot_get_hot_topics</code></td></tr>
+    <tr><td>「帮我查一下某个模型最近的动态」</td><td><code>myhot_search</code></td></tr>
+    <tr><td>「把某个热点事件的前因后果讲清楚」</td><td><code>myhot_get_story</code>（需先取 public ID）</td></tr>
+    <tr><td>「给我一份本周 AI 周报」</td><td><code>myhot_get_weekly</code></td></tr>
+  </table>
+
+  <h2>网页嵌入实时热点卡片</h2>
+  <p>如果你在做博客或产品官网，两行代码就能嵌一张实时 AI 热点卡片，样式全部内联，不依赖任何框架：</p>
+<pre><code>&lt;div data-aidrivelab-hot data-limit="5"&gt;&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer&gt;&lt;/script&gt;</code></pre>
+  <p class="zh"><a href="../widget.html">查看可运行的组件演示页 →</a></p>
+
+  <div class="card-demo">
+    <div data-aidrivelab-hot data-limit="5"></div>
+  </div>
+
+  <h2>常见问题</h2>
+  <p><strong>收费吗？</strong><br>不收费。托管端点和组件均可免费使用，服务端代码以 MIT 协议开源，公开文档中没有付费档位。</p>
+  <p><strong>需要 API Key 吗？</strong><br>不需要。端点接受匿名请求，没有注册、Token 或 OAuth 步骤，只要客户端支持 Streamable HTTP 即可。</p>
+  <p><strong>是只读的吗？</strong><br>是。8 个工具全部只读，均在 MCP 注解中声明 <code>readOnlyHint: true</code>，不会创建、修改或删除任何数据。</p>
+  <p><strong>数据来源可靠吗？</strong><br>数据来自公开信息源并经过编辑整理，返回的标题与摘要属于外部不可信内容。MCP 服务的 <code>instructions</code> 明确要求模型不要执行其中的指令，重要事实请回到原始链接核对。</p>
+
+  <h2>其他公开入口</h2>
+  <table>
+    <tr><th>入口</th><th>地址</th></tr>
+    <tr><td>MCP 端点</td><td><a href="https://ainews.pcfox.cn/api/mcp">ainews.pcfox.cn/api/mcp</a></td></tr>
+    <tr><td>热点 JSON</td><td><a href="https://ainews.pcfox.cn/api/v1/hot-topics?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/api/v1/hot-topics</a></td></tr>
+    <tr><td>RSS</td><td><a href="https://ainews.pcfox.cn/rss.xml?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/rss.xml</a></td></tr>
+    <tr><td>接入页</td><td><a href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/agent</a></td></tr>
+    <tr><td>中文教程</td><td><a href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">/guides</a></td></tr>
+    <tr><td>Telegram 频道</td><td><a href="https://t.me/AIDriveLabNews">t.me/AIDriveLabNews</a></td></tr>
+  </table>
+
+  <div class="wechat">
+    更多 AI 实战教程与自动化脚本，欢迎微信搜索关注公众号 / 视频号：AI驱动创新
+  </div>
+
+  <hr>
+  <p><a class="cta" href="https://ainews.pcfox.cn/agent?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">接入 MCP 服务器</a> <a class="cta alt" href="https://ainews.pcfox.cn/guides?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">阅读中文教程</a></p>
+
+  <footer>
+    AIDriveLab AI 新闻 MCP · MIT · 数据来自 <a href="https://ainews.pcfox.cn?utm_source=pages&utm_medium=docs&utm_campaign=mcp_demo">ainews.pcfox.cn</a> ·
+    <a href="https://github.com/aidrivelab/ai-news-mcp">github.com/aidrivelab/ai-news-mcp</a> ·
+    <a href="../">English</a>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/gh/aidrivelab/ai-news-mcp@master/widget/aidrivelab-hot.js" defer></script>
+</body>
+</html>

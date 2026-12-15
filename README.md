@@ -53,6 +53,8 @@ Drop this into any page you control (blog, docs, project homepage) to render the
 
 `data-limit` is optional (default `5`). Script size ~4.7 KB, MIT licensed. (GitHub READMEs cannot execute scripts — paste the snippet into your own page.)
 
+**Live demo:** https://aidrivelab.github.io/ai-news-mcp/ — same page rendered as real HTML (GitHub Pages), so the embed actually executes there.
+
 ## Today's Top AI Highlights (2026/12/15)
 
 - [LangChain 如何为 Deep Agents 构建 evals](https://ainews.pcfox.cn/items/zd7b1xuwl6vmkhpmv9nzvf0oy)

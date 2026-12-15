@@ -55,11 +55,11 @@ Drop this into any page you control (blog, docs, project homepage) to render the
 
 ## Today's Top AI Highlights (2026/12/15)
 
-- [OpenAI 证明 π 与 e 代数独立，仅用 21 页](https://ainews.pcfox.cn/items/z41o178bj8sjjymj9ibt459gt)
-- [OpenAI 公开 145 页论文，以自研张量几何理论证明扩展黎曼猜想](https://ainews.pcfox.cn/items/tisebmecvfidlvp6cv3sl38sb)
-- [如何为多智能体编码构建可靠护栏](https://ainews.pcfox.cn/items/cny12qlxuhcr3iurq9z61k6ho)
-- [OpenAI 发布 GPT-6.3 Astra](https://ainews.pcfox.cn/items/tnk3me9crpil9pda6e6il6n93)
-- [Mozilla 如何用 GPT-6 Cyber 发现 146 个 Firefox 漏洞](https://ainews.pcfox.cn/items/vayzbkkroblzgt89m1akdxtbo)
+- [LangChain 如何为 Deep Agents 构建 evals](https://ainews.pcfox.cn/items/zd7b1xuwl6vmkhpmv9nzvf0oy)
+- [LangChain 发布 Agent 评测就绪分步清单](https://ainews.pcfox.cn/items/m5otad9p8rhb9g7mdi3m49d1n)
+- [OpenRouter 如何用 Nano Banana 3 和 MCP 构建 AI 2D 游戏生成器](https://ainews.pcfox.cn/items/cwnzcj1llwrqnahhbq1pcapbx)
+- [OpenAI 发布 Skydive 实时电脑操作界面](https://ainews.pcfox.cn/items/lk6vuwj6dqgppi2axfypg37zw)
+- [re:Invent 2026 回顾：Amazon Bedrock、AgentCore 与 Strands 控制 AI 成本并治理 Agent 集群](https://ainews.pcfox.cn/items/dje4jsrkwi6wom1b5r5nznl5w)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

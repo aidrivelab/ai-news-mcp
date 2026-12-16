@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/15)
+## Today's Top AI Highlights (2026/12/16)
 
-- [Anthropic 发布智能体团队规模扩展的实证研究报告](https://ainews.pcfox.cn/items/xzyygiphoru73h6ib5p5ilpfb)
-- [LangChain 如何为 Deep Agents 构建 evals](https://ainews.pcfox.cn/items/zd7b1xuwl6vmkhpmv9nzvf0oy)
-- [LangChain 发布 Agent 评测就绪分步清单](https://ainews.pcfox.cn/items/m5otad9p8rhb9g7mdi3m49d1n)
-- [OpenRouter 如何用 Nano Banana 3 和 MCP 构建 AI 2D 游戏生成器](https://ainews.pcfox.cn/items/cwnzcj1llwrqnahhbq1pcapbx)
-- [OpenAI 发布 Skydive 实时电脑操作界面](https://ainews.pcfox.cn/items/lk6vuwj6dqgppi2axfypg37zw)
+- [Gemini Decision 2：前沿决策模型](https://ainews.pcfox.cn/items/er9hx1ke5rmtmchj140qdfert)
+- [OpenRouter Decisions API v1 发布：判断与抽取合入单端点](https://ainews.pcfox.cn/items/yay5zrsptm3ft4w28004purrg)
+- [Hugging Face 发布 Diffusers.js，支持浏览器端本地生成图像、视频和音乐](https://ainews.pcfox.cn/items/a6nl0wz70d8u0dlstgm9jsgpi)
+- [OpenAI 描述动态奇异机器编程技术，模型在运行时自适应构造漏洞利用](https://ainews.pcfox.cn/items/g8z7j9eqxiqv9ovn83bx6unbd)
+- [Gemini 4 与 Antigravity 如何加速科学研究](https://ainews.pcfox.cn/items/nqe2yw9wv9h14x6dxfl7uhz1n)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

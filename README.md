@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/16)
+## Today's Top AI Highlights (2026/12/17)
 
+- [Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1 全双工音视频对话模型](https://ainews.pcfox.cn/items/y3yottcd3mwe8b2lmp1genm7u)
+- [Together AI 演示 MOPD 多教师在线蒸馏的完整实现与成本拆解](https://ainews.pcfox.cn/items/mx2cve4nyso49f03t8y3f9of7)
+- [tokenizers v1.0.0 发布：最高 50 倍提速，99.99% 编码一致性](https://ainews.pcfox.cn/items/w6a60cbbbbr743m0f41aa00eb)
+- [Google 发布 Gemini Titanium 前沿网络安全模型](https://ainews.pcfox.cn/items/yev8jy3kjj288kn4zhtl8k7on)
 - [Gemini Decision 2：前沿决策模型](https://ainews.pcfox.cn/items/er9hx1ke5rmtmchj140qdfert)
-- [OpenRouter Decisions API v1 发布：判断与抽取合入单端点](https://ainews.pcfox.cn/items/yay5zrsptm3ft4w28004purrg)
-- [Hugging Face 发布 Diffusers.js，支持浏览器端本地生成图像、视频和音乐](https://ainews.pcfox.cn/items/a6nl0wz70d8u0dlstgm9jsgpi)
-- [OpenAI 描述动态奇异机器编程技术，模型在运行时自适应构造漏洞利用](https://ainews.pcfox.cn/items/g8z7j9eqxiqv9ovn83bx6unbd)
-- [Gemini 4 与 Antigravity 如何加速科学研究](https://ainews.pcfox.cn/items/nqe2yw9wv9h14x6dxfl7uhz1n)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

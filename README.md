@@ -65,11 +65,11 @@ curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aid
 
 ## Today's Top AI Highlights (2026/12/17)
 
-- [Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1 全双工音视频对话模型](https://ainews.pcfox.cn/items/y3yottcd3mwe8b2lmp1genm7u)
-- [Together AI 演示 MOPD 多教师在线蒸馏的完整实现与成本拆解](https://ainews.pcfox.cn/items/mx2cve4nyso49f03t8y3f9of7)
-- [tokenizers v1.0.0 发布：最高 50 倍提速，99.99% 编码一致性](https://ainews.pcfox.cn/items/w6a60cbbbbr743m0f41aa00eb)
-- [Google 发布 Gemini Titanium 前沿网络安全模型](https://ainews.pcfox.cn/items/yev8jy3kjj288kn4zhtl8k7on)
-- [Gemini Decision 2：前沿决策模型](https://ainews.pcfox.cn/items/er9hx1ke5rmtmchj140qdfert)
+- [Rust 版 Blender MCP 服务器 rust-blender-mcp 开源，工具调用提速 30 倍](https://ainews.pcfox.cn/items/mcvhorddqk8iey67zqohi93yi)
+- [doorlessai 开源 MCP 技能 explainer-video，用 132 个确定性模板零成本生成 1080p 解说视频](https://ainews.pcfox.cn/items/euxnw6h2pecom04cqtdage3wh)
+- [EschatiaLabs 开源 localdive，端侧运行、免费替代 OpenAI Skydive 的电脑操作智能体](https://ainews.pcfox.cn/items/miz52l0u095l35zpw5hu0mq4p)
+- [Opensky 0.9.0 开源桌面 AI 智能体发布](https://ainews.pcfox.cn/items/cxwkwesyf2umas3rdjh6ehw7l)
+- [Freefall 开源：任意模型驱动的 macOS 语音屏幕 Agent](https://ainews.pcfox.cn/items/z1sxeop46shy9z660jamo5egv)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

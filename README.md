@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/17)
+## Today's Top AI Highlights (2026/12/18)
 
-- [Rust 版 Blender MCP 服务器 rust-blender-mcp 开源，工具调用提速 30 倍](https://ainews.pcfox.cn/items/mcvhorddqk8iey67zqohi93yi)
-- [doorlessai 开源 MCP 技能 explainer-video，用 132 个确定性模板零成本生成 1080p 解说视频](https://ainews.pcfox.cn/items/euxnw6h2pecom04cqtdage3wh)
-- [EschatiaLabs 开源 localdive，端侧运行、免费替代 OpenAI Skydive 的电脑操作智能体](https://ainews.pcfox.cn/items/miz52l0u095l35zpw5hu0mq4p)
-- [Opensky 0.9.0 开源桌面 AI 智能体发布](https://ainews.pcfox.cn/items/cxwkwesyf2umas3rdjh6ehw7l)
-- [Freefall 开源：任意模型驱动的 macOS 语音屏幕 Agent](https://ainews.pcfox.cn/items/z1sxeop46shy9z660jamo5egv)
+- [GitHub Copilot Fusion 如何选模型及 Copilot Day 高频问题解答](https://ainews.pcfox.cn/items/lxbd8zg6tiltw29r92n6djyzs)
+- [如何用 Pinecone 为编码 Agent 构建语义代码搜索](https://ainews.pcfox.cn/items/zsewr5acznzfxt6va3cbp3irc)
+- [Open Higgsfield 开源发布：免订阅整合 240 余个图像与视频模型](https://ainews.pcfox.cn/items/uapqmcnpkjaf5bpf4c14kehds)
+- [Clipy 开源 Codex 屏幕录制集成工具](https://ainews.pcfox.cn/items/f141qia891i7sf9185qvuzqis)
+- [maiyulao-cad v11.4.0 发布：面向 AI Agent 的纯 Rust CAD 解析与审图工具](https://ainews.pcfox.cn/items/ajwboqdeq6gp9ics9ah35rhvf)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>公众号待发稿 · 手机一键复制</title>
+<style>
+body{font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;padding:16px 16px 60px;color:#1a1a1a;background:#fafafa}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:#666;font-size:14px;margin-bottom:18px}
+h2{font-size:16px;margin:26px 0 8px;color:#0b6}
+.box{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:16px;max-height:340px;overflow:auto}
+.box.long{max-height:520px}
+.btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:#07c160;color:#fff;border:0;font-size:16px}
+.tip{font-size:13px;color:#888;margin-top:6px}
+img.cover{width:100%;max-width:560px;border-radius:10px;border:1px solid #e3e3e3;display:block}
+ol{padding-left:20px} li{margin:6px 0}
+</style></head><body>
+<h1>公众号【AI驱动创新】待发稿</h1>
+<div class="sub">手机即可完成 · 4 步 · 约 3 分钟 · 2026-12-19 云端 CEO 分身核对</div>
+<ol>
+<li>把「① 标题」「② 摘要」「④ 正文」分别复制进公众号编辑器</li>
+<li>「③ 封面」长按图片保存，再上传为首图</li>
+<li>文末「阅读原文」填「⑤ 链接」</li>
+<li>预览 → 群发</li>
+</ol>
+
+<h2>① 标题（点「复制」）</h2>
+<div class="box" id="t">云服务器跑 AI 应用：99 元首年之后会发生什么</div>
+<button class="btn" onclick="cp('t',this)">复制标题</button>
+
+<h2>② 摘要</h2>
+<div class="box" id="s">99 元首年到期要续 400 多，这钱该不该花？按两家官网刊例价算清续费价、流量包超支和新客资格，再给一条 10 分钟跑通的部署路径。</div>
+<button class="btn" onclick="cp('s',this)">复制摘要</button>
+
+<h2>③ 封面（长按图片 → 保存到相册）</h2>
+<img class="cover" src="cover-99-cloud.png" alt="封面 2.35:1">
+
+<h2>④ 正文（点「复制全文」，或长按全选）</h2>
+<div class="box long" id="b">常有人问我：99 元买的那台轻量云服务器，到期续费要 400 多，这钱还该不该续？
+
+这个问题问得比大多数教程都值钱。因为大家被广告吸引来的第一眼是「99 元一年」，但真正决定你第二年还跑不跑得下去的，是续费价、流量包和资格限制。这篇文章不吹参数，只算账：一台便宜云服务器到底能不能跑 AI 应用，跑起来一年要花多少钱，以及哪里最容易踩坑。
+
+一、先说结论：99 元的机器能不能跑 AI 应用
+
+能，但有前提。
+
+我按两家官网当前的规格页和价格页梳理了一遍。腾讯云轻量应用服务器入门型套餐写的是 2 核 2GB 内存、40GB SSD 系统盘、3Mbps 带宽、每月 200GB 流量包，价格 45 元/月，按年付 459 元/年（85 折）。阿里云轻量应用服务器按流量计费套餐有四档：1 核 1GB 配 40GB SSD、3Mbps、500GB 流量包，95 元/月；1 核 2GB 配 40GB SSD、5Mbps、1000GB 流量包，145 元/月；2 核 4GB 配 60GB SSD、8Mbps、1500GB 流量包，260 元/月；2 核 8GB 配 80GB SSD、10Mbps、2000GB 流量包，360 元/月。
+
+所以这里有个容易踩的误区：别用 CPU 核数当唯一标尺。腾讯 2 核 2G 是 45 元/月，阿里云要 2 核得到 260 元/月那一档，但那是 2 核 4GB、1500GB 流量包，配置和流量包根本不是一回事，只比核数会得出完全错误的结论。比价要连内存、带宽、每月流量包一起看。
+
+回到能不能跑。2 核 2G 跑 OpenClaw 这类开源 Agent 框架是够的，它常驻内存一般在 1GB 上下，实际以你的配置为准，日常就是收消息、定时拉数据、调几个 API。但如果你想在机器上本地跑 7B 级别的模型，别想了，2G 内存装不下权重，加载阶段就会 OOM 被杀进程。
+
+所以选型的第一条原则是：机器只负责调度和常驻服务，大模型一律调 API。这样 2 核 2G 就够，把省下的钱留给 token 费用。
+
+二、三个数字，决定你一年到底花多少
+
+第一个数字：首年价和续费价之间的落差。腾讯云轻量页面上的 459 元/年（85 折）是按年付的刊例价；如果你的首年是通过活动拿到的低价，第二年到期时按什么价续，要看控制台里的续费按钮，不是看活动页。极端情况下，首年 99 元、续费回到 459 元的刊例价，就是涨了 4.6 倍。所以下单前，请务必点开控制台的「续费管理」看一眼续费价格，再决定买几年。
+
+第二个数字：流量包超了以后按 GB 收。阿里云轻量价格页写得很清楚，超出月流量配额后按实际使用量收费，价格 0.8 元/GB。腾讯云 200GB/月 的入门套餐，如果你在上面挂了图床、做了视频转码，或者把服务暴露给爬虫扫，流量会超得很快。超 100GB 就是 80 元，已经接近半个月的月租了。部署前先想清楚：这台机器是只给自己用，还是要对外提供服务。
+
+第三个数字：新客资格。99 元这种价，通常限新用户首购、每个账号限购一台，学生机还要学籍认证。如果你名下已经有过云服务器，或者这个账号买过同类产品，活动价往往用不了。买之前先看活动规则页的「参与资格」，别等付款时才发现价格变了。
+
+三、一条能落地的部署路径
+
+下面这条路径我按腾讯云 2 核 2G 入门型套餐写，阿里云同理，系统都选 Ubuntu 22.04。
+
+第一步，买完机器后进控制台，重置 root 密码，记下公网 IP。顺手把「自动快照」打开，每天一次，出问题能回滚。
+
+第二步，本地终端执行 ssh root@你的公网IP，首次登录会提示确认指纹，输 yes 再输密码。
+
+第三步，装 Docker。执行 curl -fsSL https://get.docker.com | bash，装完 systemctl enable --now docker 让它开机自启。
+
+第四步，拉镜像并启动容器。执行 docker run -d --name openclaw --restart always -p 8080:8080 -e OPENCLAW_TOKEN=你自己设的令牌 openclaw/openclaw:latest。这一步的关键是 --restart always，机器重启后服务能自己起来。
+
+第五步，放行端口。去控制台的防火墙里加一条规则，放行 TCP 8080。注意云厂商的安全组和系统内的防火墙是两层，都要放行。
+
+第六步，浏览器打开 http://你的公网IP:8080，按页面提示完成初始化。到这里，一个 7×24 小时在线的 Agent 就跑起来了，整个过程 10 分钟以内。
+
+第七步，也是大多数人跳过的一步：别让 8080 裸奔在公网上。装 nginx 做反向代理，配上 Let's Encrypt 的免费证书走 HTTPS，再把 8080 从安全组里关掉，只留 443。这半小时的功夫，能省掉后面被人扫端口、刷流量的麻烦。
+
+四、上线之后要盯的三件事
+
+一是 API 费用。机器便宜，token 才是大头。在调用大模型的地方设一个每日额度上限，超了就停，别等账单出来才发现。
+
+二是磁盘。2G 内存的机器，日志和镜像很容易把 40GB 的盘写满。给 docker 配一下日志轮转，单文件 10MB、保留 3 个，够用了。
+
+三是快照和备份。配置文件和数据库目录定期打个包传到对象存储，一个月几毛钱，但救过无数次手滑。
+
+五、最后算一笔总账
+
+按腾讯云 2 核 2G 年付 459 元算，折合每天 1.26 元。加上域名和证书，一年不到 600 元。如果你只用它跑一个 Agent，再按需调大模型 API，token 花多少取决于用量，轻度使用一个月几十块是常态。
+
+所以回到开头那个问题：99 元首年之后会发生什么？答案是，它会变成一个正常的年费，459 元上下，取决于你选的配置和当年的活动。这个价格买一台 7×24 在线的机器，不算贵。真正贵的从来不是服务器，是你没想清楚要拿它干什么。
+
+上面这七步我整理成了一份带完整命令的版本，点文末的「阅读原文」就能拿到，照着做 10 分钟能跑通。
+
+如果这篇对你有用，点个「在看」，转发给正在纠结要不要买云服务器的朋友；有问题直接留言，我看到都会回。
+
+以上为撰写时官网刊例价，以官网当前活动为准。
+
+更多 AI 实战教程与自动化脚本，欢迎微信搜索关注公众号 / 视频号：AI驱动创新，获取第一手更新。</div>
+<button class="btn" onclick="cp('b',this)">复制全文</button>
+<div class="tip">正文已核对：0 处返佣直链、0 二维码、无 Markdown 残留；文末含私域引导句。</div>
+
+<h2>⑤ 阅读原文链接</h2>
+<div class="box" id="u">https://ainews.pcfox.cn/guides/openclaw-99-cloud-deploy?utm_source=mp&amp;utm_medium=wechat&amp;utm_campaign=mp_cloud_deploy_1219</div>
+<button class="btn" onclick="cp('u',this)">复制链接</button>
+<div class="tip">带 utm，公众号来的访客可在统计里单独归因；落地页 200，含 2 个返佣 CTA。</div>
+
+<h2>发布前 4 项自查</h2>
+<div class="box">标题 24 字（≤64）· 摘要 62 字（≤120）· 封面 1175×500 = 2.35:1 · 正文 0 返佣直链 / 0 二维码</div>
+
+<script>
+function cp(id, btn){
+  var el=document.getElementById(id); var txt=el.innerText;
+  function done(ok){ btn.textContent = ok ? '已复制 ✓' : '请长按文字手动复制'; setTimeout(function(){btn.textContent='复制';},2000); }
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(txt).then(function(){done(true);},function(){legacy();});
+  } else { legacy(); }
+  function legacy(){
+    try{ var r=document.createRange(); r.selectNodeContents(el); var s=getSelection(); s.removeAllRanges(); s.addRange(r);
+      var ok=document.execCommand('copy'); s.removeAllRanges(); done(ok); }catch(e){done(false);}
+  }
+}
+</script>
+</body></html>

@@ -65,11 +65,11 @@ curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aid
 
 ## Today's Top AI Highlights (2026/12/18)
 
+- [Mistral 5 Flash 在 Intelligence Index 获 40 分，成为非中国开发的最强开源模型](https://ainews.pcfox.cn/items/b9wie2c2j7qplk0drcsrl05vf)
+- [AI 采购比价工具 Lowb 开源，聚合 1,440 余家小店与 170 余个 API 中转站](https://ainews.pcfox.cn/items/bm505p9jicuuwsmbo9fze6nv2)
+- [LangChain 如何为编码智能体重构 LangSmith CLI](https://ainews.pcfox.cn/items/nf92ykylamv3iouo9sswpijss)
 - [GitHub Copilot Fusion 如何选模型及 Copilot Day 高频问题解答](https://ainews.pcfox.cn/items/lxbd8zg6tiltw29r92n6djyzs)
 - [如何用 Pinecone 为编码 Agent 构建语义代码搜索](https://ainews.pcfox.cn/items/zsewr5acznzfxt6va3cbp3irc)
-- [Open Higgsfield 开源发布：免订阅整合 240 余个图像与视频模型](https://ainews.pcfox.cn/items/uapqmcnpkjaf5bpf4c14kehds)
-- [Clipy 开源 Codex 屏幕录制集成工具](https://ainews.pcfox.cn/items/f141qia891i7sf9185qvuzqis)
-- [maiyulao-cad v11.4.0 发布：面向 AI Agent 的纯 Rust CAD 解析与审图工具](https://ainews.pcfox.cn/items/ajwboqdeq6gp9ics9ah35rhvf)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

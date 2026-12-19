@@ -10,7 +10,10 @@ h1{font-size:20px;margin:0 0 4px}
 .sub{color:#666;font-size:14px;margin-bottom:18px}
 h2{font-size:16px;margin:26px 0 8px;color:#0b6}
 .box{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:16px;max-height:340px;overflow:auto}
-.box.long{max-height:520px}
+.box.long{max-height:520px;overflow:auto}
+.box.full{max-height:none}
+.px{position:absolute;left:-9999px;width:1px;height:1px}
+.note{font-size:12px;color:#999;margin-top:10px}
 .btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:#07c160;color:#fff;border:0;font-size:16px}
 .tip{font-size:13px;color:#888;margin-top:6px}
 img.cover{width:100%;max-width:560px;border-radius:10px;border:1px solid #e3e3e3;display:block}
@@ -101,7 +104,9 @@ ol{padding-left:20px} li{margin:6px 0}
 
 更多 AI 实战教程与自动化脚本，欢迎微信搜索关注公众号 / 视频号：AI驱动创新，获取第一手更新。</div>
 <button class="btn" onclick="cp('b',this)">复制全文</button>
+<button class="btn" onclick="tg('b',this)" style="background:#888">展开 / 收起正文</button>
 <div class="tip">正文已核对：0 处返佣直链、0 二维码、无 Markdown 残留；文末含私域引导句。</div>
+<div class="tip">手机上长按选区不顺时，先点「展开 / 收起正文」，让全文不再在滚动框里，再长按选择。</div>
 
 <h2>⑤ 阅读原文链接</h2>
 <div class="box" id="u">https://ainews.pcfox.cn/guides/openclaw-99-cloud-deploy?utm_source=mp&amp;utm_medium=wechat&amp;utm_campaign=mp_cloud_deploy_1219</div>
@@ -123,5 +128,8 @@ function cp(id, btn){
       var ok=document.execCommand('copy'); s.removeAllRanges(); done(ok); }catch(e){done(false);}
   }
 }
+function tg(id,btn){var el=document.getElementById(id);var on=el.classList.toggle('full');btn.textContent=on?'收起正文':'展开 / 收起正文';}
 </script>
+<div class="note">本页含一个 1×1 计数像素（打到 ainews.pcfox.cn），仅用于确认这条推送是否被打开；不采集设备信息、不做用户画像。</div>
+<img class="px" src="https://ainews.pcfox.cn/__wcp-open-1219.gif?src=publish" width="1" height="1" alt="" referrerpolicy="unsafe-url">
 </body></html>

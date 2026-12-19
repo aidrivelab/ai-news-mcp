@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/18)
+## Today's Top AI Highlights (2026/12/19)
 
-- [Mistral 5 Flash 在 Intelligence Index 获 40 分，成为非中国开发的最强开源模型](https://ainews.pcfox.cn/items/b9wie2c2j7qplk0drcsrl05vf)
-- [AI 采购比价工具 Lowb 开源，聚合 1,440 余家小店与 170 余个 API 中转站](https://ainews.pcfox.cn/items/bm505p9jicuuwsmbo9fze6nv2)
-- [LangChain 如何为编码智能体重构 LangSmith CLI](https://ainews.pcfox.cn/items/nf92ykylamv3iouo9sswpijss)
-- [GitHub Copilot Fusion 如何选模型及 Copilot Day 高频问题解答](https://ainews.pcfox.cn/items/lxbd8zg6tiltw29r92n6djyzs)
-- [如何用 Pinecone 为编码 Agent 构建语义代码搜索](https://ainews.pcfox.cn/items/zsewr5acznzfxt6va3cbp3irc)
+- [Google Research 分析欧盟 DMA 搜索数据共享令为何威胁用户隐私](https://ainews.pcfox.cn/items/qcxicglq79a1512x6jiz65h9g)
+- [Google 与 Harbor 共建 ATIF v2.0：统一 AI 智能体轨迹的开放格式](https://ainews.pcfox.cn/items/nttgyrgy9ogref75t94oovkyh)
+- [Google Research 用 Gemini 实现多领域数学证明发现](https://ainews.pcfox.cn/items/otgxnj19r96gwbnl80hmzhd3q)
+- [PyTorch 与 vLLM 镜像上线 Hugging Face Xet 优化注册表 cr.hf.co](https://ainews.pcfox.cn/items/qqirwq2rfljvh4wtox89v8c3g)
+- [OpenAI 详解 ChatGPT Intelligent UI 的构建方式](https://ainews.pcfox.cn/items/uhmqneuki5tqxqdt7alrrvagm)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

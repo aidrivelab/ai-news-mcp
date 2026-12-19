@@ -66,15 +66,16 @@
       },
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 7,
+        "numberOfItems": 8,
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "99 元轻量云服务器 10 分钟部署 OpenClaw / AI Agent 保姆级教程", "url": "https://ainews.pcfox.cn/guides/openclaw-99-cloud-deploy" },
           { "@type": "ListItem", "position": 2, "name": "国内外大模型 API 价格实测与免费 Token 额度领取清单", "url": "https://ainews.pcfox.cn/guides/llm-api-free-quota-2026" },
           { "@type": "ListItem", "position": 3, "name": "一行配置接入免费实时 AI 行业情报 MCP Server", "url": "https://ainews.pcfox.cn/guides/mcp-server-quickstart" },
           { "@type": "ListItem", "position": 4, "name": "Claude 接 MCP 远程 AI 新闻源：3 行命令零配置接入指南", "url": "https://ainews.pcfox.cn/guides/claude-mcp-remote-ai-news-source-3-line-setup" },
           { "@type": "ListItem", "position": 5, "name": "ChatGPT 怎么查 AI 新闻：用 MCP 接远程 AI 新闻源的零配置方法", "url": "https://ainews.pcfox.cn/guides/chatgpt-cursor-mcp-ai-news-zero-config-guide" },
-          { "@type": "ListItem", "position": 6, "name": "2026 年 5 个免费远程 MCP Server 实测", "url": "https://ainews.pcfox.cn/guides/mcp-servers-2026-free-remote-test" },
-          { "@type": "ListItem", "position": 7, "name": "Trae 怎么接 MCP：3 行配置接入远程 AI 新闻源", "url": "https://ainews.pcfox.cn/guides/trae-mcp-ai-news-zero-config" }
+          { "@type": "ListItem", "position": 6, "name": "远程 MCP 接入报错怎么查：400 / 405 / 406 / 415 与 JSON-RPC 错误码实测对照表", "url": "https://ainews.pcfox.cn/guides/mcp-remote-error-codes-troubleshooting" },
+          { "@type": "ListItem", "position": 7, "name": "Trae 怎么接 MCP：3 行配置接入远程 AI 新闻源", "url": "https://ainews.pcfox.cn/guides/trae-mcp-ai-news-zero-config" },
+          { "@type": "ListItem", "position": 8, "name": "不用桌面客户端也能用 MCP：用 curl + cron 每天把 AI 日报推到手机", "url": "https://ainews.pcfox.cn/guides/mcp-daily-brief-cron-push" }
         ]
       }
     },
@@ -159,9 +160,14 @@
       <p>在 Trae（及 Cursor）的 Settings → MCP 粘贴 3 行 JSON，零鉴权直连远程 AI 新闻源，附工具速查表与三步 curl 验证。</p>
     </li>
     <li>
-      <span class="tag">横向测评</span>
-      <a class="t" href="https://ainews.pcfox.cn/guides/mcp-servers-2026-free-remote-test?utm_source=pages&utm_medium=docs&utm_campaign=guides_hub">2026 年 5 个免费远程 MCP Server 实测</a>
-      <p>实测对比 5 个免费远程 MCP Server，拆解 Streamable HTTP 与有/无状态差异，并标注已失效的目录站，避免踩坑。</p>
+      <span class="tag">排错</span>
+      <a class="t" href="https://ainews.pcfox.cn/guides/mcp-remote-error-codes-troubleshooting?utm_source=pages&utm_medium=docs&utm_campaign=guides_hub">远程 MCP 接入报错怎么查：400 / 405 / 406 / 415 与 JSON-RPC 错误码实测对照表</a>
+      <p>在 ai-news-mcp 线上端点逐个触发错误，把 406、415、400、-32601、-32602 和参数校验失败的原文关键句、原因与修法整理成对照表，照表 1 分钟定位是配置问题还是端点问题。</p>
+    </li>
+    <li>
+      <span class="tag">自动化</span>
+      <a class="t" href="https://ainews.pcfox.cn/guides/mcp-daily-brief-cron-push?utm_source=pages&utm_medium=docs&utm_campaign=guides_hub">不用桌面客户端也能用 MCP：用 curl + cron 每天把 AI 日报推到手机（脚本可复制）</a>
+      <p>只用 Python 标准库（约 35 行），在任意 2 核 2G 云服务器上定时调用免 Key 的远程 MCP 工具 myhot_get_daily，把当天 AI 日报整理推送；附完整脚本、cron 配置与实测踩到的 403、SSE 解析两个坑。</p>
     </li>
   </ul>
 

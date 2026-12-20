@@ -3,7 +3,7 @@
   "name": "io.github.aidrivelab/ai-news-mcp",
   "description": "Remote no-API-key read-only MCP: AI news, hot topics, daily/weekly briefings, story search, gallery.",
   "title": "AIDriveLab AI News MCP (Remote, No API Key)",
-  "version": "1.0.1",
+  "version": "4.0.0",
   "websiteUrl": "https://ainews.pcfox.cn/agent",
   "repository": {
     "url": "https://github.com/aidrivelab/ai-news-mcp",

@@ -1,6 +1,6 @@
 {
   "name": "ai-news-mcp",
-  "version": "1.0.0",
+  "version": "4.0.0",
   "description": "Remote, zero-auth MCP server exposing read-only tools for AI-industry news, hot topics, stories, and periodic briefings over Streamable HTTP.",
   "license": "MIT",
   "private": true,

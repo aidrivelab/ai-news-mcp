@@ -65,11 +65,11 @@ curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aid
 
 ## Today's Top AI Highlights (2026/12/20)
 
-- [LangChain 详解持久智能体的六种构建模式](https://ainews.pcfox.cn/items/bocz8j8t67r6jtw49ellozep7)
-- [Google Research 分析欧盟 DMA 搜索数据共享令为何威胁用户隐私](https://ainews.pcfox.cn/items/qcxicglq79a1512x6jiz65h9g)
-- [Google 与 Harbor 共建 ATIF v2.0：统一 AI 智能体轨迹的开放格式](https://ainews.pcfox.cn/items/nttgyrgy9ogref75t94oovkyh)
-- [Google Research 用 Gemini 实现多领域数学证明发现](https://ainews.pcfox.cn/items/otgxnj19r96gwbnl80hmzhd3q)
-- [PyTorch 与 vLLM 镜像上线 Hugging Face Xet 优化注册表 cr.hf.co](https://ainews.pcfox.cn/items/qqirwq2rfljvh4wtox89v8c3g)
+- [LangChain 详解持久智能体的六种构建模式](undefined/items/bocz8j8t67r6jtw49ellozep7)
+- [Google Research 分析欧盟 DMA 搜索数据共享令为何威胁用户隐私](undefined/items/qcxicglq79a1512x6jiz65h9g)
+- [Google 与 Harbor 共建 ATIF v2.0：统一 AI 智能体轨迹的开放格式](undefined/items/nttgyrgy9ogref75t94oovkyh)
+- [Google Research 用 Gemini 实现多领域数学证明发现](undefined/items/otgxnj19r96gwbnl80hmzhd3q)
+- [PyTorch 与 vLLM 镜像上线 Hugging Face Xet 优化注册表 cr.hf.co](undefined/items/qqirwq2rfljvh4wtox89v8c3g)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

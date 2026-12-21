@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://aidrivelab.github.io/ai-news-mcp/sitemap.xml
+
+# AI agents and answer engines: curated entry point is /llms.txt

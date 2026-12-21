@@ -1,0 +1,80 @@
+# AIDriveLab AI News — agent entry point
+
+> Read-only AI news intelligence: hot-topic clusters, daily/weekly/monthly briefings, story search and a picture gallery.
+> Exposed as a remote MCP server (Streamable HTTP) with 8 read-only tools. No API key, no sign-up, no rate-limited tiers.
+> This file is the curated map for LLM agents, answer engines and crawlers that read `llms.txt`.
+
+## Reachability note (measured 2026-12-21)
+
+The main host `ainews.pcfox.cn` sits behind an edge rule that currently answers HTTP 403 to
+`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Bytespider` and `CCBot`, while `OAI-SearchBot` and plain
+HTTP clients receive 200. This GitHub Pages site is **not** behind that rule: all user agents above
+receive 200 here. URLs on the main host are still listed below so a crawler that can reach them has
+an accurate map; when a main-host URL is not reachable for your user agent, the Pages mirror carries
+the same integration guides.
+
+## MCP server (primary product)
+
+- Endpoint: https://ainews.pcfox.cn/api/mcp — remote Streamable HTTP, anonymous, read-only, server version 4.0.0
+- Source code: https://github.com/aidrivelab/ai-news-mcp
+- Official MCP Registry name: `io.github.aidrivelab/ai-news-mcp` (latest published version 4.0.0)
+- Tools (exact names, 8 total):
+  - `myhot_get_latest` — newest curated AI items
+  - `myhot_search` — search items by keyword
+  - `myhot_get_hot_topics` — clustered hot topics
+  - `myhot_get_story` — all coverage of one story
+  - `myhot_get_daily` — daily briefing
+  - `myhot_get_weekly` — weekly briefing
+  - `myhot_get_monthly` — monthly briefing
+  - `myhot_get_pictures` — picture gallery
+
+## Machine-readable feeds and APIs
+
+- Agent usage guide (plain Markdown, question → endpoint table): https://ainews.pcfox.cn/api/v1/agent
+- Agent landing page: https://ainews.pcfox.cn/agent
+- Curated digest RSS: https://ainews.pcfox.cn/feed.xml
+- Full-text RSS (where the source permits republishing): https://ainews.pcfox.cn/feed/full.xml
+- Combined RSS: https://ainews.pcfox.cn/rss.xml
+- REST API index: https://ainews.pcfox.cn/api/v1/
+- Site-wide llms.txt on the main host: https://ainews.pcfox.cn/llms.txt
+
+## Integration guides (main host, `/guides`)
+
+- Guide hub: https://ainews.pcfox.cn/guides
+- https://ainews.pcfox.cn/guides/mcp-server-quickstart — connect the remote MCP server in 3 lines
+- https://ainews.pcfox.cn/guides/claude-mcp-remote-ai-news-source-3-line-setup — Claude Desktop / Claude Code setup
+- https://ainews.pcfox.cn/guides/chatgpt-cursor-mcp-ai-news-zero-config-guide — Cursor + ChatGPT zero-config setup
+- https://ainews.pcfox.cn/guides/trae-mcp-ai-news-zero-config — Trae setup
+- https://ainews.pcfox.cn/guides/mcp-daily-brief-cron-push — schedule the daily brief with cron
+- https://ainews.pcfox.cn/guides/mcp-remote-error-codes-troubleshooting — remote MCP error codes
+- https://ainews.pcfox.cn/guides/llm-api-free-quota-2026 — LLM API free-quota comparison
+- https://ainews.pcfox.cn/guides/openclaw-99-cloud-deploy — self-hosting an AI agent stack on a cheap cloud server
+- Long-form originals (36 articles, Chinese): https://ainews.pcfox.cn/AIDriveLab
+
+## This GitHub Pages mirror (reachable by every user agent measured)
+
+- https://aidrivelab.github.io/ai-news-mcp/ — overview, tool list, install snippets
+- https://aidrivelab.github.io/ai-news-mcp/guides.html — tutorial index with live hot-topic cards
+- https://aidrivelab.github.io/ai-news-mcp/cloud-server-ai-deploy.html — cloud server choice for AI workloads
+- https://aidrivelab.github.io/ai-news-mcp/cloud-deploy-2026.html — 2026 cloud server pricing and deploy steps (CPS page, see disclosure)
+- https://aidrivelab.github.io/ai-news-mcp/claude-desktop.html — Claude Desktop connector
+- https://aidrivelab.github.io/ai-news-mcp/cursor.html — Cursor
+- https://aidrivelab.github.io/ai-news-mcp/cline.html — Cline
+- https://aidrivelab.github.io/ai-news-mcp/windsurf.html — Windsurf
+- https://aidrivelab.github.io/ai-news-mcp/widget.html — embeddable widget demo
+- https://aidrivelab.github.io/ai-news-mcp/originals.html — original long-form articles index
+- https://aidrivelab.github.io/ai-news-mcp/zh/ — Chinese index
+- https://aidrivelab.github.io/ai-news-mcp/sitemap.xml — full sitemap
+
+## Sponsorship disclosure
+
+Cloud-server pages link to Alibaba Cloud and Tencent Cloud affiliate programs through
+`https://ainews.pcfox.cn/go/aliyun-ai` and `https://ainews.pcfox.cn/go/tencent-cloud`.
+Links are marked `rel="sponsored"`. No pop-ups, no interstitials, no auto-redirects.
+`/agent`, `/admin`, `/about`, `/privacy` and `/terms` carry no advertising.
+
+## Content and attribution
+
+Aggregated and rewritten from public sources; each item keeps its source link. Chinese-language
+product. Daily briefing published around 08:00 Asia/Shanghai. Read-only: the public surface accepts
+no writes and stores no user data.

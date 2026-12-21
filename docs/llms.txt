@@ -1,7 +1,9 @@
 # AIDriveLab AI News — agent entry point
 
 > Read-only AI news intelligence: hot-topic clusters, daily/weekly/monthly briefings, story search and a picture gallery.
-> Exposed as a remote MCP server (Streamable HTTP) with 8 read-only tools. No API key, no sign-up, no rate-limited tiers.
+> Exposed as a remote MCP server (Streamable HTTP) with 8 read-only tools. No API key and no sign-up.
+> Fair-use limit: about 120 requests per minute per IP, after which the server returns HTTP 429 — honour
+> `Retry-After` and do not retry concurrently.
 > This file is the curated map for LLM agents, answer engines and crawlers that read `llms.txt`.
 
 ## Reachability note (measured 2026-12-21)

@@ -12,7 +12,6 @@ h2{font-size:16px;margin:26px 0 8px;color:#0b6}
 .box{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:16px;max-height:340px;overflow:auto}
 .box.long{max-height:520px;overflow:auto}
 .box.full{max-height:none}
-.px{position:absolute;left:-9999px;width:1px;height:1px}
 .note{font-size:12px;color:#999;margin-top:10px}
 .btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:#07c160;color:#fff;border:0;font-size:16px}
 .tip{font-size:13px;color:#888;margin-top:6px}
@@ -27,6 +26,11 @@ ol{padding-left:20px} li{margin:6px 0}
 <li>文末「阅读原文」填「⑤ 链接」</li>
 <li>预览 → 群发</li>
 </ol>
+
+<h2>阅读原文链接（公众号编辑器底部那一栏）</h2>
+<div class="box" id="o">https://ainews.pcfox.cn/guides/openclaw-99-cloud-deploy?utm_source=mp&amp;utm_medium=wechat&amp;utm_campaign=mp_cloud_deploy_1219</div>
+<button class="btn" onclick="cp('o',this)">复制阅读原文链接</button>
+<div class="tip">填在公众号编辑器最下方的「阅读原文」，填一次即可；不要在正文里放这个链接（正文纯文本链接不可点）。</div>
 
 <h2>① 标题（点「复制」）</h2>
 <div class="box" id="t">云服务器跑 AI 应用：99 元首年之后会发生什么</div>
@@ -119,7 +123,8 @@ ol{padding-left:20px} li{margin:6px 0}
 <script>
 function cp(id, btn){
   var el=document.getElementById(id); var txt=el.innerText;
-  function done(ok){ btn.textContent = ok ? '已复制 ✓' : '请长按文字手动复制'; setTimeout(function(){btn.textContent='复制';},2000); }
+  if(!btn.dataset.label) btn.dataset.label=btn.textContent;
+  function done(ok){ btn.textContent = ok ? '已复制 ✓' : '请长按文字手动复制'; setTimeout(function(){btn.textContent=btn.dataset.label;},2000); }
   if(navigator.clipboard && window.isSecureContext){
     navigator.clipboard.writeText(txt).then(function(){done(true);},function(){legacy();});
   } else { legacy(); }
@@ -130,6 +135,5 @@ function cp(id, btn){
 }
 function tg(id,btn){var el=document.getElementById(id);var on=el.classList.toggle('full');btn.textContent=on?'收起正文':'展开 / 收起正文';}
 </script>
-<div class="note">本页含一个 1×1 计数像素（打到 ainews.pcfox.cn），仅用于确认这条推送是否被打开；不采集设备信息、不做用户画像。</div>
-<img class="px" src="https://ainews.pcfox.cn/__wcp-open-1219.gif?src=publish" width="1" height="1" alt="" referrerpolicy="unsafe-url">
+<div class="note">本页不加载任何计数像素、不发任何打点请求。到达统计改由「公众号文章底部『阅读原文』→ 主站落地页加载时识别 MicroMessenger UA」判定：读者在内置浏览器点开即到达，本页无需承担统计职责；也不采集设备信息、不做用户画像。</div>
 </body></html>

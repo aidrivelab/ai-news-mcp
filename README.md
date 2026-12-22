@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/21)
+## Today's Top AI Highlights (2026/12/22)
 
-- [OpenTape 开源发布：聚合 42 个公开交易 API 端点，内置 MCP 与策略回测](https://ainews.pcfox.cn/items/dm5k9tim9zbqpjpy4p8hca1d7)
-- [Anthropic 下一代 Opus 禁止外部用户用于大模型预训练，内部模型不受限](https://ainews.pcfox.cn/items/tp6soy21dr66jesx7lca2tcve)
-- [LangChain 详解持久智能体的六种构建模式](https://ainews.pcfox.cn/items/bocz8j8t67r6jtw49ellozep7)
-- [Google Research 分析欧盟 DMA 搜索数据共享令为何威胁用户隐私](https://ainews.pcfox.cn/items/qcxicglq79a1512x6jiz65h9g)
-- [Google 与 Harbor 共建 ATIF v2.0：统一 AI 智能体轨迹的开放格式](https://ainews.pcfox.cn/items/nttgyrgy9ogref75t94oovkyh)
+- [OpenAI 发布 GPT-6.2 Cyber 及 Daybreak 网络安全模型](https://ainews.pcfox.cn/items/cpynm7fibs1ytnm8xpt10vpas)
+- [AWS 宣布 Claude Opus 5.6 与 Claude Sonnet 5.6 上线 Amazon Bedrock](https://ainews.pcfox.cn/items/w8djxj4db91re7nl7ylzubuig)
+- [AWS 开源 macOS 端侧 AI 应用 cross-app-local-ai，整合文本改写、语音转写与 TTS](https://ainews.pcfox.cn/items/dl0w5ik75sogpizpwq8ej60s8)
+- [Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6](https://ainews.pcfox.cn/items/rig18jky65tikjqryj885ztnl)
+- [开源工具 skyphone v0.1.0 发布：AI 编码智能体通过 ADB 实时操控手机屏幕](https://ainews.pcfox.cn/items/w9xfan8lrpbbhhzo2g2jvt41c)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

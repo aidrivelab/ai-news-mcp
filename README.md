@@ -63,9 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/30)
+## Today's Top AI Highlights (2026/12/31)
 
-
+- [lusor-ai 开源 phone-cli v0.7.3：编码智能体手机控制 CLI 与 MCP 服务器](https://ainews.pcfox.cn/items/n4gama8mgl9l7veyf5elz6rx5)
+- [google-trends-for-agent 开源：面向 Agent 与 MCP 的 Google Trends 日均搜索量校准工具](https://ainews.pcfox.cn/items/jcl4e1u4zb2otzmz7zjsbuvxb)
+- [agy-fast：面向 Google Antigravity 的零依赖本地 MCP 插件开源](https://ainews.pcfox.cn/items/z6qozsbakpmltbvziria0m7p2)
+- [LangChain 发布 Eval Engineering Skill，基于仓库上下文与 traces 构建 eval](https://ainews.pcfox.cn/items/q2cohpens7jeve8ayuufhr08i)
+- [Alphabet 称 Gemini 代码被盗属重大事件，但未确认模型权重是否也被窃取](https://ainews.pcfox.cn/items/lbsbfrdi60b94smu755fywpmn)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

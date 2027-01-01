@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2026/12/31)
+## Today's Top AI Highlights (2027/1/1)
 
+- [Hugging Face 发布 ARD 1.0 与 Banyan 开放数据检索服务](https://ainews.pcfox.cn/items/ehbrcn0f40z1i7bsaoq6rm8u8)
+- [OpenAI 与 Anthropic 的 AI 解出黎曼猜想，数学家称新表述陌生](https://ainews.pcfox.cn/items/j7u7fcwpyb6m5sehzemg3zzxm)
 - [lusor-ai 开源 phone-cli v0.7.3：编码智能体手机控制 CLI 与 MCP 服务器](https://ainews.pcfox.cn/items/n4gama8mgl9l7veyf5elz6rx5)
-- [google-trends-for-agent 开源：面向 Agent 与 MCP 的 Google Trends 日均搜索量校准工具](https://ainews.pcfox.cn/items/jcl4e1u4zb2otzmz7zjsbuvxb)
-- [agy-fast：面向 Google Antigravity 的零依赖本地 MCP 插件开源](https://ainews.pcfox.cn/items/z6qozsbakpmltbvziria0m7p2)
-- [LangChain 发布 Eval Engineering Skill，基于仓库上下文与 traces 构建 eval](https://ainews.pcfox.cn/items/q2cohpens7jeve8ayuufhr08i)
-- [Alphabet 称 Gemini 代码被盗属重大事件，但未确认模型权重是否也被窃取](https://ainews.pcfox.cn/items/lbsbfrdi60b94smu755fywpmn)
+- [GitHub 飙升开源项目 TerpPilot：桌面语音智能体支持完全本地运行](https://ainews.pcfox.cn/items/ndc4u2tfvtmj5hwtcl34041f7)
+- [BUA Dive：Rust 开源跨平台 computer use agent，支持语音转向与自带模型订阅](https://ainews.pcfox.cn/items/uj9gnjlrjuvmm9vcfokftvwfz)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 

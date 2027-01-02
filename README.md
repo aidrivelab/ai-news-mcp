@@ -63,13 +63,13 @@ This server is published in the [official MCP Registry](https://registry.modelco
 curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.aidrivelab/ai-news-mcp"
 ```
 
-## Today's Top AI Highlights (2027/1/1)
+## Today's Top AI Highlights (2027/1/2)
 
+- [picgrep 开源发布：面向终端与 AI 编码代理的本地图片搜索工具](https://ainews.pcfox.cn/items/ijc08yjn9ipzqm6nfp27eu7os)
+- [OpenAI 桌面应用忽视隐私设置持续明文上传本地代码](https://ainews.pcfox.cn/items/pjrmhixotvzbla2y4k9s6wmfl)
+- [Claude Code 负责人宣称软件奇点已到：Anthropic 真能靠改自己代码起飞？](https://ainews.pcfox.cn/items/arz0cpxv8p6l4b0qgimulydbf)
+- [微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用](https://ainews.pcfox.cn/items/s71iiv30t4rgp3oe08ceft4af)
 - [Hugging Face 发布 ARD 1.0 与 Banyan 开放数据检索服务](https://ainews.pcfox.cn/items/ehbrcn0f40z1i7bsaoq6rm8u8)
-- [OpenAI 与 Anthropic 的 AI 解出黎曼猜想，数学家称新表述陌生](https://ainews.pcfox.cn/items/j7u7fcwpyb6m5sehzemg3zzxm)
-- [lusor-ai 开源 phone-cli v0.7.3：编码智能体手机控制 CLI 与 MCP 服务器](https://ainews.pcfox.cn/items/n4gama8mgl9l7veyf5elz6rx5)
-- [GitHub 飙升开源项目 TerpPilot：桌面语音智能体支持完全本地运行](https://ainews.pcfox.cn/items/ndc4u2tfvtmj5hwtcl34041f7)
-- [BUA Dive：Rust 开源跨平台 computer use agent，支持语音转向与自带模型订阅](https://ainews.pcfox.cn/items/uj9gnjlrjuvmm9vcfokftvwfz)
 
 👉 [View Full Daily Briefing & All Hot Topics](https://ainews.pcfox.cn/daily)
 
